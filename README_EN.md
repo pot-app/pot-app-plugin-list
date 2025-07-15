@@ -59,6 +59,7 @@ Pot app plugin collection from the community.
 - [pot-app-recognize-plugin-baimiao](https://github.com/TechDecryptor/pot-app-recognize-plugin-baimiao) - Baimiao recognize plugin
 - [pot-app-recognize-plugin-qwen-ocr](https://github.com/sun-i/pot-app-recognize-plugin-qwen-ocr) - Qwen recognize plugin
 - [pot-app-recognize-plugin-ollama](https://github.com/Strivy-ZSY/pot-app-recognize-plugin-ollama) - Ollama recognize plugin
+- [pot-app-recognize-plugin-openai-compatible-vision](https://github.com/TioSisai/OpenAI-Compatible-Vision) - Compatible with multiple large vision models, multi-functional vision tasks (recognition/translation/custom) plugin
 
 ## TTS
 

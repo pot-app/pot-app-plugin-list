@@ -59,6 +59,7 @@
 - [pot-app-recognize-plugin-baimiao](https://github.com/TechDecryptor/pot-app-recognize-plugin-baimiao) - 白描 文字识别插件
 - [pot-app-recognize-plugin-qwen-ocr](https://github.com/sun-i/pot-app-recognize-plugin-qwen-ocr) - 千问 文字识别插件
 - [pot-app-recognize-plugin-ollama](https://github.com/Strivy-ZSY/pot-app-recognize-plugin-ollama) - Ollama 文字识别插件
+- [pot-app-recognize-plugin-openai-compatible-vision](https://github.com/TioSisai/OpenAI-Compatible-Vision) - 多种视觉大模型兼容 多功能视觉任务(识别/翻译/自定义)插件
 
 ## 语音合成
 
