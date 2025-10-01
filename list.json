@@ -287,6 +287,14 @@
       "url": "https://github.com/pot-app/pot-app-collection-plugin-shanbay",
       "offical": true,
       "illegal": false
+    },
+    {
+      "name": "pot-app-collection-plugin-momo",
+      "desc_en": "Momo vocabulary collection plugin",
+      "desc_zh": "墨墨背单词 生词本插件",
+      "url": "https://github.com/leod86/pot-app-collection-plugin-momo",
+      "offical": false,
+      "illegal": true
     }
   ]
 }
