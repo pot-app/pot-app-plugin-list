@@ -47,6 +47,7 @@ Pot app plugin collection from the community.
 - [pot-app-translate-plugin-cohere](https://github.com/omegaduncan/pot-app-translate-plugin-cohere) - Cohere translate plugin
 - [pot-app-translate-plugin-deepseek](https://github.com/Tzulao55/pot-app-translate-plugin-deepseek) - DeepSeek translate plugin
 - [pot-app-translate-plugin-localdeepseek-r1](https://github.com/Strivy-ZSY/pot-app-translate-plugin-localdeepseek-r1) - Local DeepSeek-R1 translate plugin (No display of R1 thought process)
+- [ppot-app-translate-plugin-llm](https://github.com/iceriny/pot-app-translate-plugin-llm) - A flexible LLM translation plugin that supports policy selection, currently compatible with two model platforms: DeepSeek official and Siliconflow.
 
 ## Recognize
 
