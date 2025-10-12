@@ -47,6 +47,7 @@
 - [pot-app-translate-plugin-cohere](https://github.com/omegaduncan/pot-app-translate-plugin-cohere) - Cohere 翻译插件
 - [pot-app-translate-plugin-deepseek](https://github.com/Tzulao55/pot-app-translate-plugin-deepseek) - DeepSeek 翻译插件
 - [pot-app-translate-plugin-localdeepseek-r1](https://github.com/Strivy-ZSY/pot-app-translate-plugin-localdeepseek-r1) - 本地DeepSeek-R1 翻译插件 (输出不显示R1思考过程)
+- [ppot-app-translate-plugin-llm](https://github.com/iceriny/pot-app-translate-plugin-llm) - 支持策略选择的灵活的 LLM 翻译插件, 目前支持 DeepSeek官方, 硅基流动 两个模型平台
 
 ## 文字识别
 
