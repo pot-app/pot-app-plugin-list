@@ -169,6 +169,14 @@
     "url": "https://github.com/Strivy-ZSY/pot-app-translate-plugin-localdeepseek-r1",
     "offical": false,
     "illegal": false
+    },
+    {
+    "name": "pot-app-translate-plugin-llm",
+    "desc_en": "API calls for translation requests are currently supported by `deepseek official API` and `siliconflow` providers, with translation strategies including standard, polishing, colloquialization, and phonetic transcription.",
+    "desc_zh": "调用API进行翻译请求, 目前支持`deepseek官方API` 和 `siliconflow` 提供商, 支持翻译策略(标准,润色,口语化,音标)",
+    "url": "https://github.com/iceriny/pot-app-translate-plugin-llm",
+    "offical": false,
+    "illegal": false
     }
   ],
   "recognize": [
