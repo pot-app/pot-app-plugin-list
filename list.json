@@ -287,6 +287,14 @@
       "url": "https://github.com/pot-app/pot-app-collection-plugin-shanbay",
       "offical": true,
       "illegal": false
+    },
+    {
+      "name": "PotObsidian",
+      "desc_en": "Save translations to Obsidian in Spaced Repetition flashcard format",
+      "desc_zh": "将翻译结果以 Flashcard 格式保存到 Obsidian 生词本",
+      "url": "https://github.com/MaolinSun32/PotObsidian",
+      "offical": false,
+      "illegal": false
     }
   ]
 }
