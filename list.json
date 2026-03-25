@@ -163,6 +163,14 @@
     "illegal": false
     },
     {
+    "name": "pot-app-translate-plugin-qwen-mt",
+    "desc_en": "Qwen-MT translate plugin",
+    "desc_zh": "Qwen-MT 翻译插件",
+    "url": "https://github.com/Aluviancat/pot-app-translate-plugin-qwen-mt",
+    "offical": false,
+    "illegal": false
+    },
+    {
     "name": "pot-app-translate-plugin-localdeepseek-r1",
     "desc_en": "Local DeepSeek-R1 translate plugin (No display of R1 thought process)",
     "desc_zh": "本地DeepSeek-R1 翻译插件 (输出不显示R1思考过程)",
