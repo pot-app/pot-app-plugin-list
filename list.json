@@ -251,6 +251,14 @@
       "url": "https://github.com/saillill/pot-app-recognize-plugin-deepseek",
       "offical": false,
       "illegal": false
+    },
+    {
+      "name": "pot-app-recognize-plugin-openai-compatible",
+      "desc_en": "OpenAI Compatible OCR plugin, works with any OpenAI-format API",
+      "desc_zh": "OpenAI 兼容 OCR 插件，适配任意 OpenAI 接口格式的视觉模型",
+      "url": "https://github.com/saillill/pot-app-recognize-plugin-openai-compatible",
+      "offical": false,
+      "illegal": false
     }
   ],
   "tts": [
