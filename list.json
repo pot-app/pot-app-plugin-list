@@ -169,6 +169,14 @@
     "url": "https://github.com/Strivy-ZSY/pot-app-translate-plugin-localdeepseek-r1",
     "offical": false,
     "illegal": false
+    },
+    {
+      "name": "pot-app-translate-plugin-lm-studio",
+      "desc_en": "LM Studio translate plugin",
+      "desc_zh": "LM Studio 翻译插件",
+      "url": "https://github.com/kaininx/pot-app-translate-plugin-lm-studio",
+      "offical": false,
+      "illegal": false
     }
   ],
   "recognize": [
@@ -241,6 +249,14 @@
       "desc_en": "Ollama recognize plugin",
       "desc_zh": "Ollama 文字识别插件",
       "url": "https://github.com/Strivy-ZSY/pot-app-recognize-plugin-ollama",
+      "offical": false,
+      "illegal": false
+    },
+    {
+      "name": "pot-app-recognize-plugin-lm-studio",
+      "desc_en": "LM Studio recognize plugin",
+      "desc_zh": "LM Studio 文字识别插件",
+      "url": "https://github.com/kaininx/pot-app-recognize-plugin-lm-studio",
       "offical": false,
       "illegal": false
     }
